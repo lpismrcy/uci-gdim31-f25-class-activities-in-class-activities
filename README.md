@@ -37,6 +37,9 @@ https://docs.google.com/document/d/12l7FHfmPBRSnvi6Jb-3WfliCk0vT8dCjRlWnLtkU3Pc/
 Member Variables: Need a speed variable to determine how quick the bats move. Need a player/target variable so the bats can be assigned where to go.
 Methods: Need a Start(); method to declare the speed variable. Need a method that can be turned on and off that determines when the bat should chase the player, and the details about when. This method needs to be in Update() as it needs to constantly be checking when to go to the player. Need a method that can enable/disable this componet of the bat.
 
+### W8
+The issue is line two is that it is moving the rat on the global x axis. This means that the rat will not move forward with its local axis. When the rat rotates it could be facing sideways to the direction it moves. This is fixed by changing the axis it moves on from global to local.
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
