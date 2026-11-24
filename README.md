@@ -40,6 +40,9 @@ Methods: Need a Start(); method to declare the speed variable. Need a method tha
 ### W8
 The issue is line two is that it is moving the rat on the global x axis. This means that the rat will not move forward with its local axis. When the rat rotates it could be facing sideways to the direction it moves. This is fixed by changing the axis it moves on from global to local.
 
+### W9
+Today in class I worked on getting the basic floor tilemap set up and the movement for the player working. This means all the buttons that move the player and active the kick are coded.
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
