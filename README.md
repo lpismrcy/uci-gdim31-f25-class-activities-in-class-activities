@@ -46,6 +46,8 @@ Today in class I worked on getting the basic floor tilemap set up and the moveme
 ### W10
 <img width="845" height="695" alt="Screenshot 2026-11-30 174918" src="https://github.com/user-attachments/assets/97fd06ec-b939-44b5-8439-ebf4e5b2291f" />
 
+Today in class I got the item rarity enum sysetem completely set up and the end screen set up. The current items have now all been assigned a rarity. There is a Ui object in the top left which now updates when an object of a specific rarity has been kicked, and on the final screen a final score is calcutlated using those values.
+
 
 
 ## Open-Source Assets
