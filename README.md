@@ -44,6 +44,8 @@ The issue is line two is that it is moving the rat on the global x axis. This me
 Today in class I worked on getting the basic floor tilemap set up and the movement for the player working. This means all the buttons that move the player and active the kick are coded.\
 
 ### W10
+<img width="845" height="695" alt="Screenshot 2026-11-30 174918" src="https://github.com/user-attachments/assets/97fd06ec-b939-44b5-8439-ebf4e5b2291f" />
+
 
 
 ## Open-Source Assets
